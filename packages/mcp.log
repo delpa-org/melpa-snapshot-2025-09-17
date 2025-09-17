@@ -1,0 +1,20 @@
+Package: mcp
+Fetcher: github
+Source:  https://github.com/lizqwerscott/mcp.el
+
+Updating /mnt/store/melpa/working/mcp/
+Checking out 5f06a78fe74f58888f115bf30838ede5e013f4af
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/mcp/
+  to /tmp/mcpvDbuFD/mcp-20250829.1241
+    mcp-hub.el -> mcp-hub.el
+    mcp.el -> mcp.el
+Created mcp-20250829.1241.tar containing:
+  mcp-20250829.1241/
+  mcp-20250829.1241/mcp-hub.el
+  mcp-20250829.1241/mcp-pkg.el
+  mcp-20250829.1241/mcp.el
+ ✓ Success:
+  2025-09-17T01:29:34+0000  mcp-20250829.1241.entry
+  2025-09-17T01:29:33+0000  mcp-20250829.1241.tar
+Built mcp in 2.715s, finished at 2025-09-17T01:29:34+0000

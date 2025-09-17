@@ -1,0 +1,18 @@
+Package: communinfo
+Fetcher: codeberg
+Source:  https://codeberg.org/mekeor/communinfo
+
+Updating /mnt/store/melpa/working/communinfo/
+Checking out feda0794ba63e407089c7f134e52a92f58d070b8
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/communinfo/
+  to /tmp/communinfo3fXgUu/communinfo-20250726.2115
+    communinfo.el -> communinfo.el
+Created communinfo-20250726.2115.tar containing:
+  communinfo-20250726.2115/
+  communinfo-20250726.2115/communinfo-pkg.el
+  communinfo-20250726.2115/communinfo.el
+ ✓ Success:
+  2025-09-17T00:55:52+0000  communinfo-20250726.2115.entry
+  2025-09-17T00:55:52+0000  communinfo-20250726.2115.tar
+Built communinfo in 3.804s, finished at 2025-09-17T00:55:53+0000

@@ -1,0 +1,36 @@
+Package: epkg
+Fetcher: github
+Source:  https://github.com/emacscollective/epkg
+
+Updating /mnt/store/melpa/working/epkg/
+Checking out b6922f112dd0b523df0e2da49b4cc9327b1085ba
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/epkg/
+  to /tmp/epkgnHwrNB/epkg-20250901.1551
+  ! lisp/epkg-desc.el -> epkg-desc.el
+  ! lisp/epkg-elpa.el -> epkg-elpa.el
+  ! lisp/epkg-list.el -> epkg-list.el
+  ! lisp/epkg-org.el -> epkg-org.el
+  ! lisp/epkg-schemata.el -> epkg-schemata.el
+  ! lisp/epkg-utils.el -> epkg-utils.el
+  ! lisp/epkg.el -> epkg.el
+  ! docs/epkg.texi -> epkg.texi
+    .dir-locals.el -> .dir-locals.el
+Generating epkg.info
+Created epkg-20250901.1551.tar containing:
+  epkg-20250901.1551/
+  epkg-20250901.1551/.dir-locals.el
+  epkg-20250901.1551/dir
+  epkg-20250901.1551/epkg-desc.el
+  epkg-20250901.1551/epkg-elpa.el
+  epkg-20250901.1551/epkg-list.el
+  epkg-20250901.1551/epkg-org.el
+  epkg-20250901.1551/epkg-pkg.el
+  epkg-20250901.1551/epkg-schemata.el
+  epkg-20250901.1551/epkg-utils.el
+  epkg-20250901.1551/epkg.el
+  epkg-20250901.1551/epkg.info
+ ✓ Success:
+  2025-09-17T01:05:36+0000  epkg-20250901.1551.entry
+  2025-09-17T01:05:36+0000  epkg-20250901.1551.tar
+Built epkg in 4.267s, finished at 2025-09-17T01:05:36+0000

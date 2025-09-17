@@ -1,0 +1,35 @@
+Package: nerd-icons
+Fetcher: github
+Source:  https://github.com/rainstormstudio/nerd-icons.el
+
+Updating /mnt/store/melpa/working/nerd-icons/
+Checking out 3774e0578b1023bd2ae10735e28c0cd1ccf46889
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/nerd-icons/
+  to /tmp/nerd-icons4RuVz8/nerd-icons-20250904.1654
+    nerd-icons-data.el -> nerd-icons-data.el
+    nerd-icons-faces.el -> nerd-icons-faces.el
+    nerd-icons.el -> nerd-icons.el
+    data => data
+Created nerd-icons-20250904.1654.tar containing:
+  nerd-icons-20250904.1654/
+  nerd-icons-20250904.1654/data/
+  nerd-icons-20250904.1654/data/nerd-icons-data-codicon.el
+  nerd-icons-20250904.1654/data/nerd-icons-data-devicon.el
+  nerd-icons-20250904.1654/data/nerd-icons-data-faicon.el
+  nerd-icons-20250904.1654/data/nerd-icons-data-flicon.el
+  nerd-icons-20250904.1654/data/nerd-icons-data-ipsicon.el
+  nerd-icons-20250904.1654/data/nerd-icons-data-mdicon.el
+  nerd-icons-20250904.1654/data/nerd-icons-data-octicon.el
+  nerd-icons-20250904.1654/data/nerd-icons-data-pomicon.el
+  nerd-icons-20250904.1654/data/nerd-icons-data-powerline.el
+  nerd-icons-20250904.1654/data/nerd-icons-data-sucicon.el
+  nerd-icons-20250904.1654/data/nerd-icons-data-wicon.el
+  nerd-icons-20250904.1654/nerd-icons-data.el
+  nerd-icons-20250904.1654/nerd-icons-faces.el
+  nerd-icons-20250904.1654/nerd-icons-pkg.el
+  nerd-icons-20250904.1654/nerd-icons.el
+ ✓ Success:
+  2025-09-17T01:32:32+0000  nerd-icons-20250904.1654.entry
+  2025-09-17T01:32:32+0000  nerd-icons-20250904.1654.tar
+Built nerd-icons in 3.049s, finished at 2025-09-17T01:32:32+0000

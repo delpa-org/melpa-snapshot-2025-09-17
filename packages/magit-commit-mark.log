@@ -1,0 +1,18 @@
+Package: magit-commit-mark
+Fetcher: codeberg
+Source:  https://codeberg.org/ideasman42/emacs-magit-commit-mark
+
+Updating /mnt/store/melpa/working/magit-commit-mark/
+Checking out e4a6ea43206c1b640c125fb7e489b0522647b52e
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/magit-commit-mark/
+  to /tmp/magit-commit-markzBO35d/magit-commit-mark-20250611.2320
+    magit-commit-mark.el -> magit-commit-mark.el
+Created magit-commit-mark-20250611.2320.tar containing:
+  magit-commit-mark-20250611.2320/
+  magit-commit-mark-20250611.2320/magit-commit-mark-pkg.el
+  magit-commit-mark-20250611.2320/magit-commit-mark.el
+ ✓ Success:
+  2025-09-17T01:28:12+0000  magit-commit-mark-20250611.2320.entry
+  2025-09-17T01:28:12+0000  magit-commit-mark-20250611.2320.tar
+Built magit-commit-mark in 3.544s, finished at 2025-09-17T01:28:13+0000

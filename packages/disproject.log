@@ -1,0 +1,28 @@
+Package: disproject
+Fetcher: github
+Source:  https://github.com/aurtzy/disproject
+
+Updating /mnt/store/melpa/working/disproject/
+Checking out 5ab01bdfd3732db4aafe934da3665abf57a036f4
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/disproject/
+  to /tmp/disprojectPzSRKP/disproject-20250822.2145
+    disproject.el -> disproject.el
+  ! doc/disproject.texi -> disproject.texi
+  ! doc/doclicense.texi -> doclicense.texi
+  ! doc/gpl.texi -> gpl.texi
+Generating disproject.info
+Generating doclicense.info
+Generating gpl.info
+Created disproject-20250822.2145.tar containing:
+  disproject-20250822.2145/
+  disproject-20250822.2145/dir
+  disproject-20250822.2145/disproject-pkg.el
+  disproject-20250822.2145/disproject.el
+  disproject-20250822.2145/disproject.info
+  disproject-20250822.2145/doclicense.info
+  disproject-20250822.2145/gpl.info
+ ✓ Success:
+  2025-09-17T01:01:26+0000  disproject-20250822.2145.entry
+  2025-09-17T01:01:26+0000  disproject-20250822.2145.tar
+Built disproject in 8.134s, finished at 2025-09-17T01:01:27+0000

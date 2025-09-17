@@ -1,0 +1,23 @@
+Package: python-mode
+Fetcher: gitlab
+Source:  https://gitlab.com/python-mode-devs/python-mode
+
+Updating /mnt/store/melpa/working/python-mode/
+Checking out 47e4eec51ccb32f57185f6add31ebcb6e92f9f0c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/python-mode/
+  to /tmp/python-mode7Ddvuf/python-mode-20250829.1331
+    python-mode.el -> python-mode.el
+    completion/pycomplete.el -> completion/pycomplete.el
+    completion/pycomplete.py -> completion/pycomplete.py
+Created python-mode-20250829.1331.tar containing:
+  python-mode-20250829.1331/
+  python-mode-20250829.1331/completion/
+  python-mode-20250829.1331/completion/pycomplete.el
+  python-mode-20250829.1331/completion/pycomplete.py
+  python-mode-20250829.1331/python-mode-pkg.el
+  python-mode-20250829.1331/python-mode.el
+ ✓ Success:
+  2025-09-17T01:44:35+0000  python-mode-20250829.1331.entry
+  2025-09-17T01:44:35+0000  python-mode-20250829.1331.tar
+Built python-mode in 4.235s, finished at 2025-09-17T01:44:36+0000

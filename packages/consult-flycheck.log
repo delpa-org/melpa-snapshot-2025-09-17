@@ -1,0 +1,18 @@
+Package: consult-flycheck
+Fetcher: github
+Source:  https://github.com/minad/consult-flycheck
+
+Updating /mnt/store/melpa/working/consult-flycheck/
+Checking out 86dcb0bf2897be0f2b915ade96b1915ab23c3ee9
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/consult-flycheck/
+  to /tmp/consult-flycheck23tdhy/consult-flycheck-20250724.1511
+    consult-flycheck.el -> consult-flycheck.el
+Created consult-flycheck-20250724.1511.tar containing:
+  consult-flycheck-20250724.1511/
+  consult-flycheck-20250724.1511/consult-flycheck-pkg.el
+  consult-flycheck-20250724.1511/consult-flycheck.el
+ ✓ Success:
+  2025-09-17T00:57:07+0000  consult-flycheck-20250724.1511.entry
+  2025-09-17T00:57:07+0000  consult-flycheck-20250724.1511.tar
+Built consult-flycheck in 2.449s, finished at 2025-09-17T00:57:08+0000

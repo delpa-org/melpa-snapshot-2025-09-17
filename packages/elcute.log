@@ -1,0 +1,18 @@
+Package: elcute
+Fetcher: codeberg
+Source:  https://codeberg.org/vilij/slurpbarf-elcute
+
+Updating /mnt/store/melpa/working/elcute/
+Checking out 3f1c0befad5a70cf51ca38131cfa1f6fa287cbf6
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/elcute/
+  to /tmp/elcute54BoBO/elcute-20250707.823
+    elcute.el -> elcute.el
+Created elcute-20250707.823.tar containing:
+  elcute-20250707.823/
+  elcute-20250707.823/elcute-pkg.el
+  elcute-20250707.823/elcute.el
+ ✓ Success:
+  2025-09-17T01:03:56+0000  elcute-20250707.823.entry
+  2025-09-17T01:03:56+0000  elcute-20250707.823.tar
+Built elcute in 2.716s, finished at 2025-09-17T01:03:57+0000

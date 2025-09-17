@@ -1,0 +1,18 @@
+Package: org-index
+Fetcher: github
+Source:  https://github.com/marcIhm/org-index
+
+Updating /mnt/store/melpa/working/org-index/
+Checking out 77bdcefab4cfc673844e21eaea7b446e40498ef6
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-index/
+  to /tmp/org-indexBGJTzf/org-index-20250914.850
+    org-index.el -> org-index.el
+Created org-index-20250914.850.tar containing:
+  org-index-20250914.850/
+  org-index-20250914.850/org-index-pkg.el
+  org-index-20250914.850/org-index.el
+ ✓ Success:
+  2025-09-17T01:36:37+0000  org-index-20250914.850.entry
+  2025-09-17T01:36:37+0000  org-index-20250914.850.tar
+Built org-index in 1.746s, finished at 2025-09-17T01:36:38+0000

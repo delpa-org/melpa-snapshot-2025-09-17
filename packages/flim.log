@@ -1,0 +1,76 @@
+Package: flim
+Fetcher: github
+Source:  https://github.com/emacsmirror/flim
+
+Updating /mnt/store/melpa/working/flim/
+Checking out ae9a19093cc5b9be98083c3a0ab90c690a59b561
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/flim/
+  to /tmp/flimi4E38N/flim-20250914.1846
+    mime-en.texi -> mime-en.texi
+    mime-ja.texi -> mime-ja.texi
+    sasl.texi -> sasl.texi
+    eword-decode.el -> eword-decode.el
+    eword-encode.el -> eword-encode.el
+    flim.el -> flim.el
+    hmac-sha1.el -> hmac-sha1.el
+    luna.el -> luna.el
+    lunit.el -> lunit.el
+    mel-g.el -> mel-g.el
+    mel-q-ccl.el -> mel-q-ccl.el
+    mel-q.el -> mel-q.el
+    mel-u.el -> mel-u.el
+    mel.el -> mel.el
+    mime-conf.el -> mime-conf.el
+    mime-def.el -> mime-def.el
+    mime-parse.el -> mime-parse.el
+    mime.el -> mime.el
+    mmbuffer.el -> mmbuffer.el
+    mmcooked.el -> mmcooked.el
+    mmexternal.el -> mmexternal.el
+    mmgeneric.el -> mmgeneric.el
+    qmtp.el -> qmtp.el
+    sasl-scram.el -> sasl-scram.el
+    sasl-xoauth2.el -> sasl-xoauth2.el
+    sasl.el -> sasl.el
+    smtp.el -> smtp.el
+    std11.el -> std11.el
+Generating mime-en.info
+Generating mime-ja.info
+Generating sasl.info
+Created flim-20250914.1846.tar containing:
+  flim-20250914.1846/
+  flim-20250914.1846/dir
+  flim-20250914.1846/eword-decode.el
+  flim-20250914.1846/eword-encode.el
+  flim-20250914.1846/flim-pkg.el
+  flim-20250914.1846/flim.el
+  flim-20250914.1846/hmac-sha1.el
+  flim-20250914.1846/luna.el
+  flim-20250914.1846/lunit.el
+  flim-20250914.1846/mel-g.el
+  flim-20250914.1846/mel-q-ccl.el
+  flim-20250914.1846/mel-q.el
+  flim-20250914.1846/mel-u.el
+  flim-20250914.1846/mel.el
+  flim-20250914.1846/mime-conf.el
+  flim-20250914.1846/mime-def.el
+  flim-20250914.1846/mime-en.info
+  flim-20250914.1846/mime-ja.info
+  flim-20250914.1846/mime-parse.el
+  flim-20250914.1846/mime.el
+  flim-20250914.1846/mmbuffer.el
+  flim-20250914.1846/mmcooked.el
+  flim-20250914.1846/mmexternal.el
+  flim-20250914.1846/mmgeneric.el
+  flim-20250914.1846/qmtp.el
+  flim-20250914.1846/sasl-scram.el
+  flim-20250914.1846/sasl-xoauth2.el
+  flim-20250914.1846/sasl.el
+  flim-20250914.1846/sasl.info
+  flim-20250914.1846/smtp.el
+  flim-20250914.1846/std11.el
+ ✓ Success:
+  2025-09-17T01:09:44+0000  flim-20250914.1846.entry
+  2025-09-17T01:09:44+0000  flim-20250914.1846.tar
+Built flim in 7.221s, finished at 2025-09-17T01:09:44+0000

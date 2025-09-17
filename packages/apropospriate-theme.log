@@ -1,0 +1,23 @@
+Package: apropospriate-theme
+Fetcher: github
+Source:  https://github.com/waymondo/apropospriate-theme
+
+Updating /mnt/store/melpa/working/apropospriate-theme/
+Checking out 4457fb40db9893fe92f4afcd9420c37c503701f0
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/apropospriate-theme/
+  to /tmp/apropospriate-themeEtJk05/apropospriate-theme-20250724.1422
+    apropospriate-dark-theme.el -> apropospriate-dark-theme.el
+    apropospriate-light-theme.el -> apropospriate-light-theme.el
+    apropospriate-theme-pkg.el -> apropospriate-theme-pkg.el
+    apropospriate-theme.el -> apropospriate-theme.el
+Created apropospriate-theme-20250724.1422.tar containing:
+  apropospriate-theme-20250724.1422/
+  apropospriate-theme-20250724.1422/apropospriate-dark-theme.el
+  apropospriate-theme-20250724.1422/apropospriate-light-theme.el
+  apropospriate-theme-20250724.1422/apropospriate-theme-pkg.el
+  apropospriate-theme-20250724.1422/apropospriate-theme.el
+ ✓ Success:
+  2025-09-17T00:48:47+0000  apropospriate-theme-20250724.1422.entry
+  2025-09-17T00:48:47+0000  apropospriate-theme-20250724.1422.tar
+Built apropospriate-theme in 2.476s, finished at 2025-09-17T00:48:47+0000

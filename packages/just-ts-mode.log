@@ -1,0 +1,18 @@
+Package: just-ts-mode
+Fetcher: github
+Source:  https://github.com/leon-barrett/just-ts-mode.el
+
+Updating /mnt/store/melpa/working/just-ts-mode/
+Checking out f4fb841f93222fcefccabd641281553b4c8d9d6e
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/just-ts-mode/
+  to /tmp/just-ts-modeLleRrP/just-ts-mode-20250828.1824
+    just-ts-mode.el -> just-ts-mode.el
+Created just-ts-mode-20250828.1824.tar containing:
+  just-ts-mode-20250828.1824/
+  just-ts-mode-20250828.1824/just-ts-mode-pkg.el
+  just-ts-mode-20250828.1824/just-ts-mode.el
+ ✓ Success:
+  2025-09-17T01:24:21+0000  just-ts-mode-20250828.1824.entry
+  2025-09-17T01:24:21+0000  just-ts-mode-20250828.1824.tar
+Built just-ts-mode in 2.724s, finished at 2025-09-17T01:24:22+0000

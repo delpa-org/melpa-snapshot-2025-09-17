@@ -1,0 +1,24 @@
+Package: doom-modeline
+Fetcher: github
+Source:  https://github.com/seagle0128/doom-modeline
+
+Updating /mnt/store/melpa/working/doom-modeline/
+Checking out cb703c217e8eb4d6f853da7fca9f1be91d985642
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/doom-modeline/
+  to /tmp/doom-modelineTtkaE0/doom-modeline-20250729.216
+    doom-modeline-core.el -> doom-modeline-core.el
+    doom-modeline-env.el -> doom-modeline-env.el
+    doom-modeline-segments.el -> doom-modeline-segments.el
+    doom-modeline.el -> doom-modeline.el
+Created doom-modeline-20250729.216.tar containing:
+  doom-modeline-20250729.216/
+  doom-modeline-20250729.216/doom-modeline-core.el
+  doom-modeline-20250729.216/doom-modeline-env.el
+  doom-modeline-20250729.216/doom-modeline-pkg.el
+  doom-modeline-20250729.216/doom-modeline-segments.el
+  doom-modeline-20250729.216/doom-modeline.el
+ ✓ Success:
+  2025-09-17T01:01:56+0000  doom-modeline-20250729.216.entry
+  2025-09-17T01:01:56+0000  doom-modeline-20250729.216.tar
+Built doom-modeline in 4.036s, finished at 2025-09-17T01:01:57+0000

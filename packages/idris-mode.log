@@ -1,0 +1,66 @@
+Package: idris-mode
+Fetcher: github
+Source:  https://github.com/idris-hackers/idris-mode
+
+Updating /mnt/store/melpa/working/idris-mode/
+Checking out da5c22f43622112de9e54d8ef9d3ee324d6973f9
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/idris-mode/
+  to /tmp/idris-modeB9TthJ/idris-mode-20250825.758
+    flycheck-idris.el -> flycheck-idris.el
+    idris-commands.el -> idris-commands.el
+    idris-common-utils.el -> idris-common-utils.el
+    idris-compat.el -> idris-compat.el
+    idris-core.el -> idris-core.el
+    idris-events.el -> idris-events.el
+    idris-highlight-input.el -> idris-highlight-input.el
+    idris-hole-list.el -> idris-hole-list.el
+    idris-info.el -> idris-info.el
+    idris-ipkg-mode.el -> idris-ipkg-mode.el
+    idris-keys.el -> idris-keys.el
+    idris-log.el -> idris-log.el
+    idris-mode.el -> idris-mode.el
+    idris-navigate.el -> idris-navigate.el
+    idris-prover.el -> idris-prover.el
+    idris-repl.el -> idris-repl.el
+    idris-settings.el -> idris-settings.el
+    idris-simple-indent.el -> idris-simple-indent.el
+    idris-syntax.el -> idris-syntax.el
+    idris-tree-info.el -> idris-tree-info.el
+    idris-warnings-tree.el -> idris-warnings-tree.el
+    idris-warnings.el -> idris-warnings.el
+    idris-xref.el -> idris-xref.el
+    inferior-idris.el -> inferior-idris.el
+    logo-small.png -> logo-small.png
+Created idris-mode-20250825.758.tar containing:
+  idris-mode-20250825.758/
+  idris-mode-20250825.758/flycheck-idris.el
+  idris-mode-20250825.758/idris-commands.el
+  idris-mode-20250825.758/idris-common-utils.el
+  idris-mode-20250825.758/idris-compat.el
+  idris-mode-20250825.758/idris-core.el
+  idris-mode-20250825.758/idris-events.el
+  idris-mode-20250825.758/idris-highlight-input.el
+  idris-mode-20250825.758/idris-hole-list.el
+  idris-mode-20250825.758/idris-info.el
+  idris-mode-20250825.758/idris-ipkg-mode.el
+  idris-mode-20250825.758/idris-keys.el
+  idris-mode-20250825.758/idris-log.el
+  idris-mode-20250825.758/idris-mode-pkg.el
+  idris-mode-20250825.758/idris-mode.el
+  idris-mode-20250825.758/idris-navigate.el
+  idris-mode-20250825.758/idris-prover.el
+  idris-mode-20250825.758/idris-repl.el
+  idris-mode-20250825.758/idris-settings.el
+  idris-mode-20250825.758/idris-simple-indent.el
+  idris-mode-20250825.758/idris-syntax.el
+  idris-mode-20250825.758/idris-tree-info.el
+  idris-mode-20250825.758/idris-warnings-tree.el
+  idris-mode-20250825.758/idris-warnings.el
+  idris-mode-20250825.758/idris-xref.el
+  idris-mode-20250825.758/inferior-idris.el
+  idris-mode-20250825.758/logo-small.png
+ ✓ Success:
+  2025-09-17T01:21:03+0000  idris-mode-20250825.758.entry
+  2025-09-17T01:21:03+0000  idris-mode-20250825.758.tar
+Built idris-mode in 5.290s, finished at 2025-09-17T01:21:04+0000

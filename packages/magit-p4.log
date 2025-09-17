@@ -1,0 +1,18 @@
+Package: magit-p4
+Fetcher: github
+Source:  https://github.com/emacsorphanage/magit-p4
+
+Updating /mnt/store/melpa/working/magit-p4/
+Checking out 19c54db7423ef87a3688b0ac1e882c2341efee84
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/magit-p4/
+  to /tmp/magit-p4BmV58X/magit-p4-20250902.311
+    magit-p4.el -> magit-p4.el
+Created magit-p4-20250902.311.tar containing:
+  magit-p4-20250902.311/
+  magit-p4-20250902.311/magit-p4-pkg.el
+  magit-p4-20250902.311/magit-p4.el
+ ✓ Success:
+  2025-09-17T01:28:23+0000  magit-p4-20250902.311.entry
+  2025-09-17T01:28:23+0000  magit-p4-20250902.311.tar
+Built magit-p4 in 3.183s, finished at 2025-09-17T01:28:24+0000

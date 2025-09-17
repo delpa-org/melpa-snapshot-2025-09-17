@@ -1,0 +1,18 @@
+Package: neut-mode
+Fetcher: github
+Source:  https://github.com/vekatze/neut-mode
+
+Updating /mnt/store/melpa/working/neut-mode/
+Checking out 8cfea9d387dd252de40c941c52b08699d45e1f04
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/neut-mode/
+  to /tmp/neut-modetKYAt4/neut-mode-20250608.958
+    neut-mode.el -> neut-mode.el
+Created neut-mode-20250608.958.tar containing:
+  neut-mode-20250608.958/
+  neut-mode-20250608.958/neut-mode-pkg.el
+  neut-mode-20250608.958/neut-mode.el
+ ✓ Success:
+  2025-09-17T01:32:41+0000  neut-mode-20250608.958.entry
+  2025-09-17T01:32:41+0000  neut-mode-20250608.958.tar
+Built neut-mode in 2.722s, finished at 2025-09-17T01:32:42+0000

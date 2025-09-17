@@ -1,0 +1,18 @@
+Package: package-lint-flymake
+Fetcher: github
+Source:  https://github.com/purcell/package-lint
+
+Updating /mnt/store/melpa/working/package-lint-flymake/
+Checking out 26b27201f1276a71257d328513152494e3edfc5d
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/package-lint-flymake/
+  to /tmp/package-lint-flymakesHe93H/package-lint-flymake-20250418.1424
+    package-lint-flymake.el -> package-lint-flymake.el
+Created package-lint-flymake-20250418.1424.tar containing:
+  package-lint-flymake-20250418.1424/
+  package-lint-flymake-20250418.1424/package-lint-flymake-pkg.el
+  package-lint-flymake-20250418.1424/package-lint-flymake.el
+ ✓ Success:
+  2025-09-17T01:39:39+0000  package-lint-flymake-20250418.1424.entry
+  2025-09-17T01:39:39+0000  package-lint-flymake-20250418.1424.tar
+Built package-lint-flymake in 2.490s, finished at 2025-09-17T01:39:40+0000

@@ -1,0 +1,18 @@
+Package: govc
+Fetcher: github
+Source:  https://github.com/vmware/govmomi
+
+Updating /mnt/store/melpa/working/govc/
+Checking out bedcaadc5399abbaaaebac504718a1b043cd354d
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/govc/
+  to /tmp/govcPMRbth/govc-20250702.120
+  ! govc/emacs/govc.el -> govc.el
+Created govc-20250702.120.tar containing:
+  govc-20250702.120/
+  govc-20250702.120/govc-pkg.el
+  govc-20250702.120/govc.el
+ ✓ Success:
+  2025-09-17T01:15:44+0000  govc-20250702.120.entry
+  2025-09-17T01:15:44+0000  govc-20250702.120.tar
+Built govc in 4.652s, finished at 2025-09-17T01:15:45+0000

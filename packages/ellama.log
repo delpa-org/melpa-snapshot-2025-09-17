@@ -1,0 +1,34 @@
+Package: ellama
+Fetcher: github
+Source:  https://github.com/s-kostyaev/ellama
+
+Updating /mnt/store/melpa/working/ellama/
+Checking out 018c2151d1f231a3e3a15a5e99cf39157d758ee4
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ellama/
+  to /tmp/ellamaJBuEQZ/ellama-20250801.1740
+    ellama-blueprint.el -> ellama-blueprint.el
+    ellama-community-prompts.el -> ellama-community-prompts.el
+    ellama-context.el -> ellama-context.el
+    ellama-manual.el -> ellama-manual.el
+    ellama-transient.el -> ellama-transient.el
+    ellama.el -> ellama.el
+    ellama.info -> ellama.info
+    doclicense.texi -> doclicense.texi
+Generating doclicense.info
+Created ellama-20250801.1740.tar containing:
+  ellama-20250801.1740/
+  ellama-20250801.1740/dir
+  ellama-20250801.1740/doclicense.info
+  ellama-20250801.1740/ellama-blueprint.el
+  ellama-20250801.1740/ellama-community-prompts.el
+  ellama-20250801.1740/ellama-context.el
+  ellama-20250801.1740/ellama-manual.el
+  ellama-20250801.1740/ellama-pkg.el
+  ellama-20250801.1740/ellama-transient.el
+  ellama-20250801.1740/ellama.el
+  ellama-20250801.1740/ellama.info
+ ✓ Success:
+  2025-09-17T01:04:30+0000  ellama-20250801.1740.entry
+  2025-09-17T01:04:30+0000  ellama-20250801.1740.tar
+Built ellama in 4.212s, finished at 2025-09-17T01:04:30+0000

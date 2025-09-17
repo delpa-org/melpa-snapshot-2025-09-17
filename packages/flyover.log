@@ -1,0 +1,18 @@
+Package: flyover
+Fetcher: github
+Source:  https://github.com/konrad1977/flyover
+
+Updating /mnt/store/melpa/working/flyover/
+Checking out 190e12205915de8334ed85c9ea1a8c0f6a3b19c1
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/flyover/
+  to /tmp/flyoverOm3IyC/flyover-20250916.657
+    flyover.el -> flyover.el
+Created flyover-20250916.657.tar containing:
+  flyover-20250916.657/
+  flyover-20250916.657/flyover-pkg.el
+  flyover-20250916.657/flyover.el
+ ✓ Success:
+  2025-09-17T01:12:01+0000  flyover-20250916.657.entry
+  2025-09-17T01:12:01+0000  flyover-20250916.657.tar
+Built flyover in 5.386s, finished at 2025-09-17T01:12:03+0000

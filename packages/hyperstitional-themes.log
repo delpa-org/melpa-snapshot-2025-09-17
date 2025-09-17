@@ -1,0 +1,22 @@
+Package: hyperstitional-themes
+Fetcher: github
+Source:  https://github.com/precompute/hyperstitional-themes
+
+Updating /mnt/store/melpa/working/hyperstitional-themes/
+Checking out 0fe57ce5edb4237608ff93a41d9f24edb287eec0
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/hyperstitional-themes/
+  to /tmp/hyperstitional-themesPBMEf1/hyperstitional-themes-20250611.1813
+    hyperstitional-themes-digitalsear-inverted-theme.el -> hyperstitional-themes-digitalsear-inverted-theme.el
+    hyperstitional-themes-digitalsear-theme.el -> hyperstitional-themes-digitalsear-theme.el
+    hyperstitional-themes.el -> hyperstitional-themes.el
+Created hyperstitional-themes-20250611.1813.tar containing:
+  hyperstitional-themes-20250611.1813/
+  hyperstitional-themes-20250611.1813/hyperstitional-themes-digitalsear-inverted-theme.el
+  hyperstitional-themes-20250611.1813/hyperstitional-themes-digitalsear-theme.el
+  hyperstitional-themes-20250611.1813/hyperstitional-themes-pkg.el
+  hyperstitional-themes-20250611.1813/hyperstitional-themes.el
+ ✓ Success:
+  2025-09-17T01:20:25+0000  hyperstitional-themes-20250611.1813.entry
+  2025-09-17T01:20:25+0000  hyperstitional-themes-20250611.1813.tar
+Built hyperstitional-themes in 3.211s, finished at 2025-09-17T01:20:26+0000

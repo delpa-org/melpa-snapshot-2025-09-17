@@ -1,0 +1,20 @@
+Package: gerrit
+Fetcher: github
+Source:  https://github.com/twmr/gerrit.el
+
+Updating /mnt/store/melpa/working/gerrit/
+Checking out 69e12cee9da6b08a87039e247c069a099539cb19
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/gerrit/
+  to /tmp/gerritIicWE3/gerrit-20250112.802
+    gerrit-rest.el -> gerrit-rest.el
+    gerrit.el -> gerrit.el
+Created gerrit-20250112.802.tar containing:
+  gerrit-20250112.802/
+  gerrit-20250112.802/gerrit-pkg.el
+  gerrit-20250112.802/gerrit-rest.el
+  gerrit-20250112.802/gerrit.el
+ ✓ Success:
+  2025-09-17T01:13:38+0000  gerrit-20250112.802.entry
+  2025-09-17T01:13:38+0000  gerrit-20250112.802.tar
+Built gerrit in 3.213s, finished at 2025-09-17T01:13:39+0000

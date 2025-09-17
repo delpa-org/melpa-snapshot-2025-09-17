@@ -1,0 +1,18 @@
+Package: julia-vterm
+Fetcher: github
+Source:  https://github.com/shg/julia-vterm.el
+
+Updating /mnt/store/melpa/working/julia-vterm/
+Checking out 742255606a7a7712566dd15759cf316d584a4dc7
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/julia-vterm/
+  to /tmp/julia-vtermmGbxz7/julia-vterm-20250621.854
+    julia-vterm.el -> julia-vterm.el
+Created julia-vterm-20250621.854.tar containing:
+  julia-vterm-20250621.854/
+  julia-vterm-20250621.854/julia-vterm-pkg.el
+  julia-vterm-20250621.854/julia-vterm.el
+ ✓ Success:
+  2025-09-17T01:24:14+0000  julia-vterm-20250621.854.entry
+  2025-09-17T01:24:14+0000  julia-vterm-20250621.854.tar
+Built julia-vterm in 3.357s, finished at 2025-09-17T01:24:15+0000

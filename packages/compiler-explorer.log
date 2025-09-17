@@ -1,0 +1,18 @@
+Package: compiler-explorer
+Fetcher: github
+Source:  https://github.com/mkcms/compiler-explorer.el
+
+Updating /mnt/store/melpa/working/compiler-explorer/
+Checking out c0b845ddcc261cca747acab62834818b68d07011
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/compiler-explorer/
+  to /tmp/compiler-explorerYyChOf/compiler-explorer-20250911.1154
+    compiler-explorer.el -> compiler-explorer.el
+Created compiler-explorer-20250911.1154.tar containing:
+  compiler-explorer-20250911.1154/
+  compiler-explorer-20250911.1154/compiler-explorer-pkg.el
+  compiler-explorer-20250911.1154/compiler-explorer.el
+ ✓ Success:
+  2025-09-17T00:56:48+0000  compiler-explorer-20250911.1154.entry
+  2025-09-17T00:56:48+0000  compiler-explorer-20250911.1154.tar
+Built compiler-explorer in 3.080s, finished at 2025-09-17T00:56:49+0000

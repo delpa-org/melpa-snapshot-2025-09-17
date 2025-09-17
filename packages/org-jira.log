@@ -1,0 +1,22 @@
+Package: org-jira
+Fetcher: github
+Source:  https://github.com/ahungry/org-jira
+
+Updating /mnt/store/melpa/working/org-jira/
+Checking out c7259fa13b8eb99a988b06cdaf3a04f9109904de
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-jira/
+  to /tmp/org-jirafCMySW/org-jira-20250802.302
+    jiralib.el -> jiralib.el
+    org-jira.el -> org-jira.el
+    org-jira-sdk.el -> org-jira-sdk.el
+Created org-jira-20250802.302.tar containing:
+  org-jira-20250802.302/
+  org-jira-20250802.302/jiralib.el
+  org-jira-20250802.302/org-jira-pkg.el
+  org-jira-20250802.302/org-jira-sdk.el
+  org-jira-20250802.302/org-jira.el
+ ✓ Success:
+  2025-09-17T01:36:45+0000  org-jira-20250802.302.entry
+  2025-09-17T01:36:45+0000  org-jira-20250802.302.tar
+Built org-jira in 2.580s, finished at 2025-09-17T01:36:45+0000

@@ -1,0 +1,5 @@
+Package: quiz
+Fetcher: github
+Source:  https://github.com/davep/quiz.el
+
+Updating /mnt/store/melpa/working/quiz/

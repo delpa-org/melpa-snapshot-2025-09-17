@@ -1,0 +1,18 @@
+Package: grammarly
+Fetcher: github
+Source:  https://github.com/emacs-grammarly/grammarly
+
+Updating /mnt/store/melpa/working/grammarly/
+Checking out c67f8d49bf89fb176e4a125b8fc4be4a41446a95
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/grammarly/
+  to /tmp/grammarlyPZBN3G/grammarly-20250101.849
+    grammarly.el -> grammarly.el
+Created grammarly-20250101.849.tar containing:
+  grammarly-20250101.849/
+  grammarly-20250101.849/grammarly-pkg.el
+  grammarly-20250101.849/grammarly.el
+ ✓ Success:
+  2025-09-17T01:15:56+0000  grammarly-20250101.849.entry
+  2025-09-17T01:15:56+0000  grammarly-20250101.849.tar
+Built grammarly in 2.754s, finished at 2025-09-17T01:15:57+0000

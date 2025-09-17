@@ -1,0 +1,18 @@
+Package: git-annex
+Fetcher: github
+Source:  https://github.com/jwiegley/git-annex-el
+
+Updating /mnt/store/melpa/working/git-annex/
+Checking out 7f12f0acb2548e22946c17b3cdd58a3376434294
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/git-annex/
+  to /tmp/git-annexQWAivP/git-annex-20250626.2344
+    git-annex.el -> git-annex.el
+Created git-annex-20250626.2344.tar containing:
+  git-annex-20250626.2344/
+  git-annex-20250626.2344/git-annex-pkg.el
+  git-annex-20250626.2344/git-annex.el
+ ✓ Success:
+  2025-09-17T01:13:52+0000  git-annex-20250626.2344.entry
+  2025-09-17T01:13:52+0000  git-annex-20250626.2344.tar
+Built git-annex in 2.900s, finished at 2025-09-17T01:13:52+0000

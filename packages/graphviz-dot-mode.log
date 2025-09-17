@@ -1,0 +1,20 @@
+Package: graphviz-dot-mode
+Fetcher: github
+Source:  https://github.com/ppareit/graphviz-dot-mode
+
+Updating /mnt/store/melpa/working/graphviz-dot-mode/
+Checking out 2c7ba85d19cbed4984d0cab31aa33800ffa89f78
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/graphviz-dot-mode/
+  to /tmp/graphviz-dot-modea0FFVY/graphviz-dot-mode-20250715.1358
+    graphviz-dot-flycheck.el -> graphviz-dot-flycheck.el
+    graphviz-dot-mode.el -> graphviz-dot-mode.el
+Created graphviz-dot-mode-20250715.1358.tar containing:
+  graphviz-dot-mode-20250715.1358/
+  graphviz-dot-mode-20250715.1358/graphviz-dot-flycheck.el
+  graphviz-dot-mode-20250715.1358/graphviz-dot-mode-pkg.el
+  graphviz-dot-mode-20250715.1358/graphviz-dot-mode.el
+ ✓ Success:
+  2025-09-17T01:16:02+0000  graphviz-dot-mode-20250715.1358.entry
+  2025-09-17T01:16:02+0000  graphviz-dot-mode-20250715.1358.tar
+Built graphviz-dot-mode in 3.464s, finished at 2025-09-17T01:16:03+0000

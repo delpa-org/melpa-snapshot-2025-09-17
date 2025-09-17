@@ -1,0 +1,18 @@
+Package: nerd-icons-completion
+Fetcher: github
+Source:  https://github.com/rainstormstudio/nerd-icons-completion
+
+Updating /mnt/store/melpa/working/nerd-icons-completion/
+Checking out d7582d430283d8e085227a249f6c8b79199b1829
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/nerd-icons-completion/
+  to /tmp/nerd-icons-completionljmoic/nerd-icons-completion-20250910.1356
+    nerd-icons-completion.el -> nerd-icons-completion.el
+Created nerd-icons-completion-20250910.1356.tar containing:
+  nerd-icons-completion-20250910.1356/
+  nerd-icons-completion-20250910.1356/nerd-icons-completion-pkg.el
+  nerd-icons-completion-20250910.1356/nerd-icons-completion.el
+ ✓ Success:
+  2025-09-17T01:32:32+0000  nerd-icons-completion-20250910.1356.entry
+  2025-09-17T01:32:32+0000  nerd-icons-completion-20250910.1356.tar
+Built nerd-icons-completion in 2.612s, finished at 2025-09-17T01:32:33+0000

@@ -1,0 +1,56 @@
+Package: evil
+Fetcher: github
+Source:  https://github.com/emacs-evil/evil
+
+Updating /mnt/store/melpa/working/evil/
+Checking out 334a636621577e77f834bca0c6ecdcec67c6ff1e
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/evil/
+  to /tmp/evilnF4znI/evil-20250812.1023
+    evil-command-window.el -> evil-command-window.el
+    evil-commands.el -> evil-commands.el
+    evil-common.el -> evil-common.el
+    evil-core.el -> evil-core.el
+    evil-development.el -> evil-development.el
+    evil-digraphs.el -> evil-digraphs.el
+    evil-ex.el -> evil-ex.el
+    evil-integration.el -> evil-integration.el
+    evil-jumps.el -> evil-jumps.el
+    evil-keybindings.el -> evil-keybindings.el
+    evil-macros.el -> evil-macros.el
+    evil-maps.el -> evil-maps.el
+    evil-repeat.el -> evil-repeat.el
+    evil-search.el -> evil-search.el
+    evil-states.el -> evil-states.el
+    evil-types.el -> evil-types.el
+    evil-vars.el -> evil-vars.el
+    evil.el -> evil.el
+  ! doc/build/texinfo/evil.texi -> evil.texi
+Generating evil.info
+Created evil-20250812.1023.tar containing:
+  evil-20250812.1023/
+  evil-20250812.1023/dir
+  evil-20250812.1023/evil-command-window.el
+  evil-20250812.1023/evil-commands.el
+  evil-20250812.1023/evil-common.el
+  evil-20250812.1023/evil-core.el
+  evil-20250812.1023/evil-development.el
+  evil-20250812.1023/evil-digraphs.el
+  evil-20250812.1023/evil-ex.el
+  evil-20250812.1023/evil-integration.el
+  evil-20250812.1023/evil-jumps.el
+  evil-20250812.1023/evil-keybindings.el
+  evil-20250812.1023/evil-macros.el
+  evil-20250812.1023/evil-maps.el
+  evil-20250812.1023/evil-pkg.el
+  evil-20250812.1023/evil-repeat.el
+  evil-20250812.1023/evil-search.el
+  evil-20250812.1023/evil-states.el
+  evil-20250812.1023/evil-types.el
+  evil-20250812.1023/evil-vars.el
+  evil-20250812.1023/evil.el
+  evil-20250812.1023/evil.info
+ ✓ Success:
+  2025-09-17T01:07:16+0000  evil-20250812.1023.entry
+  2025-09-17T01:07:16+0000  evil-20250812.1023.tar
+Built evil in 6.520s, finished at 2025-09-17T01:07:17+0000

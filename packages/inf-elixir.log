@@ -1,0 +1,18 @@
+Package: inf-elixir
+Fetcher: github
+Source:  https://github.com/J3RN/inf-elixir
+
+Updating /mnt/store/melpa/working/inf-elixir/
+Checking out 857210b83f3c6a68673222c1271c40cb0b5641bc
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/inf-elixir/
+  to /tmp/inf-elixirJakFvB/inf-elixir-20231229.1939
+    inf-elixir.el -> inf-elixir.el
+Created inf-elixir-20231229.1939.tar containing:
+  inf-elixir-20231229.1939/
+  inf-elixir-20231229.1939/inf-elixir-pkg.el
+  inf-elixir-20231229.1939/inf-elixir.el
+ ✓ Success:
+  2025-09-17T01:21:32+0000  inf-elixir-20231229.1939.entry
+  2025-09-17T01:21:32+0000  inf-elixir-20231229.1939.tar
+Built inf-elixir in 3.334s, finished at 2025-09-17T01:21:33+0000

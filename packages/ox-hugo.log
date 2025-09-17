@@ -1,0 +1,26 @@
+Package: ox-hugo
+Fetcher: github
+Source:  https://github.com/kaushalmodi/ox-hugo
+
+Updating /mnt/store/melpa/working/ox-hugo/
+Checking out 6499e35bb04bec2629e51305ffb8a30ae988f92a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ox-hugo/
+  to /tmp/ox-hugou3RiaB/ox-hugo-20250814.1439
+    org-hugo-auto-export-mode.el -> org-hugo-auto-export-mode.el
+    ox-blackfriday.el -> ox-blackfriday.el
+    ox-hugo-deprecated.el -> ox-hugo-deprecated.el
+    ox-hugo-pandoc-cite.el -> ox-hugo-pandoc-cite.el
+    ox-hugo.el -> ox-hugo.el
+Created ox-hugo-20250814.1439.tar containing:
+  ox-hugo-20250814.1439/
+  ox-hugo-20250814.1439/org-hugo-auto-export-mode.el
+  ox-hugo-20250814.1439/ox-blackfriday.el
+  ox-hugo-20250814.1439/ox-hugo-deprecated.el
+  ox-hugo-20250814.1439/ox-hugo-pandoc-cite.el
+  ox-hugo-20250814.1439/ox-hugo-pkg.el
+  ox-hugo-20250814.1439/ox-hugo.el
+ ✓ Success:
+  2025-09-17T01:39:08+0000  ox-hugo-20250814.1439.entry
+  2025-09-17T01:39:08+0000  ox-hugo-20250814.1439.tar
+Built ox-hugo in 3.003s, finished at 2025-09-17T01:39:09+0000

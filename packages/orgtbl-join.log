@@ -1,0 +1,21 @@
+Package: orgtbl-join
+Fetcher: github
+Source:  https://github.com/tbanel/orgtbljoin
+
+Updating /mnt/store/melpa/working/orgtbl-join/
+Checking out 05bf2dd1dbc94bb510c0de6e965abf7c79d5e085
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/orgtbl-join/
+  to /tmp/orgtbl-joinCsNQM2/orgtbl-join-20250912.1329
+    orgtbl-join.el -> orgtbl-join.el
+    orgtbl-join.info -> orgtbl-join.info
+Created orgtbl-join-20250912.1329.tar containing:
+  orgtbl-join-20250912.1329/
+  orgtbl-join-20250912.1329/dir
+  orgtbl-join-20250912.1329/orgtbl-join-pkg.el
+  orgtbl-join-20250912.1329/orgtbl-join.el
+  orgtbl-join-20250912.1329/orgtbl-join.info
+ ✓ Success:
+  2025-09-17T01:38:34+0000  orgtbl-join-20250912.1329.entry
+  2025-09-17T01:38:34+0000  orgtbl-join-20250912.1329.tar
+Built orgtbl-join in 1.580s, finished at 2025-09-17T01:38:34+0000

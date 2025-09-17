@@ -1,0 +1,18 @@
+Package: hl-todo
+Fetcher: github
+Source:  https://github.com/tarsius/hl-todo
+
+Updating /mnt/store/melpa/working/hl-todo/
+Checking out 862d903e7242f3cf90e05846aa52a4270851d496
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/hl-todo/
+  to /tmp/hl-todoxi09Zu/hl-todo-20250901.1609
+    hl-todo.el -> hl-todo.el
+Created hl-todo-20250901.1609.tar containing:
+  hl-todo-20250901.1609/
+  hl-todo-20250901.1609/hl-todo-pkg.el
+  hl-todo-20250901.1609/hl-todo.el
+ ✓ Success:
+  2025-09-17T01:19:49+0000  hl-todo-20250901.1609.entry
+  2025-09-17T01:19:49+0000  hl-todo-20250901.1609.tar
+Built hl-todo in 2.814s, finished at 2025-09-17T01:19:49+0000

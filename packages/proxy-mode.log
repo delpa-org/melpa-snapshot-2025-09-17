@@ -1,0 +1,5 @@
+Package: proxy-mode
+Fetcher: git
+Source:  https://repo.or.cz/proxy-mode.git
+
+Updating /mnt/store/melpa/working/proxy-mode/

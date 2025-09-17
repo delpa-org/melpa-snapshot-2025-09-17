@@ -1,0 +1,24 @@
+Package: embark
+Fetcher: github
+Source:  https://github.com/oantolin/embark
+
+Updating /mnt/store/melpa/working/embark/
+Checking out 1371a1e33e3a3d96557beb28dccf1fa762f6ae22
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/embark/
+  to /tmp/embarkt0N95G/embark-20250825.1352
+    embark.el -> embark.el
+    embark-org.el -> embark-org.el
+    embark.texi -> embark.texi
+Generating embark.info
+Created embark-20250825.1352.tar containing:
+  embark-20250825.1352/
+  embark-20250825.1352/dir
+  embark-20250825.1352/embark-org.el
+  embark-20250825.1352/embark-pkg.el
+  embark-20250825.1352/embark.el
+  embark-20250825.1352/embark.info
+ ✓ Success:
+  2025-09-17T01:05:00+0000  embark-20250825.1352.entry
+  2025-09-17T01:05:00+0000  embark-20250825.1352.tar
+Built embark in 3.929s, finished at 2025-09-17T01:05:00+0000

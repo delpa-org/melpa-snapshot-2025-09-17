@@ -1,0 +1,18 @@
+Package: kubel
+Fetcher: github
+Source:  https://github.com/abrochard/kubel
+
+Updating /mnt/store/melpa/working/kubel/
+Checking out 9218d91b1085a4cdb240377c335142909df6a9e3
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/kubel/
+  to /tmp/kubeltEJDlV/kubel-20250713.1542
+    kubel.el -> kubel.el
+Created kubel-20250713.1542.tar containing:
+  kubel-20250713.1542/
+  kubel-20250713.1542/kubel-pkg.el
+  kubel-20250713.1542/kubel.el
+ ✓ Success:
+  2025-09-17T01:25:25+0000  kubel-20250713.1542.entry
+  2025-09-17T01:25:25+0000  kubel-20250713.1542.tar
+Built kubel in 2.716s, finished at 2025-09-17T01:25:26+0000

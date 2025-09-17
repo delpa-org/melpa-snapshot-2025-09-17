@@ -1,0 +1,57 @@
+Package: gpt
+Fetcher: github
+Source:  https://github.com/stuhlmueller/gpt.el
+
+Updating /mnt/store/melpa/working/gpt/
+Checking out 4c9f9eb6279381a9b9f4863f7ac35f15f07fd2cf
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/gpt/
+  to /tmp/gpttbD0tu/gpt-20250807.2036
+    gpt-api.el -> gpt-api.el
+    gpt-core.el -> gpt-core.el
+    gpt-mode.el -> gpt-mode.el
+    gpt-ui.el -> gpt-ui.el
+    gpt.el -> gpt.el
+    gpt.py -> gpt.py
+    providers => providers
+  ! providers/__init__.py -> __init__.py
+  ! providers/anthropic_provider.py -> anthropic_provider.py
+  ! providers/common.py -> common.py
+  ! providers/google_provider.py -> google_provider.py
+  ! providers/openai_provider.py -> openai_provider.py
+  ! providers/test_anthropic_provider.py -> test_anthropic_provider.py
+  ! providers/test_common.py -> test_common.py
+  ! providers/test_google_provider.py -> test_google_provider.py
+  ! providers/test_openai_provider.py -> test_openai_provider.py
+Created gpt-20250807.2036.tar containing:
+  gpt-20250807.2036/
+  gpt-20250807.2036/__init__.py
+  gpt-20250807.2036/anthropic_provider.py
+  gpt-20250807.2036/common.py
+  gpt-20250807.2036/google_provider.py
+  gpt-20250807.2036/gpt-api.el
+  gpt-20250807.2036/gpt-core.el
+  gpt-20250807.2036/gpt-mode.el
+  gpt-20250807.2036/gpt-pkg.el
+  gpt-20250807.2036/gpt-ui.el
+  gpt-20250807.2036/gpt.el
+  gpt-20250807.2036/gpt.py
+  gpt-20250807.2036/openai_provider.py
+  gpt-20250807.2036/providers/
+  gpt-20250807.2036/providers/__init__.py
+  gpt-20250807.2036/providers/anthropic_provider.py
+  gpt-20250807.2036/providers/common.py
+  gpt-20250807.2036/providers/google_provider.py
+  gpt-20250807.2036/providers/openai_provider.py
+  gpt-20250807.2036/providers/test_anthropic_provider.py
+  gpt-20250807.2036/providers/test_common.py
+  gpt-20250807.2036/providers/test_google_provider.py
+  gpt-20250807.2036/providers/test_openai_provider.py
+  gpt-20250807.2036/test_anthropic_provider.py
+  gpt-20250807.2036/test_common.py
+  gpt-20250807.2036/test_google_provider.py
+  gpt-20250807.2036/test_openai_provider.py
+ ✓ Success:
+  2025-09-17T01:15:46+0000  gpt-20250807.2036.entry
+  2025-09-17T01:15:46+0000  gpt-20250807.2036.tar
+Built gpt in 2.920s, finished at 2025-09-17T01:15:47+0000

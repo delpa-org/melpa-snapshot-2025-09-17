@@ -1,0 +1,18 @@
+Package: doc-show-inline
+Fetcher: codeberg
+Source:  https://codeberg.org/ideasman42/emacs-doc-show-inline
+
+Updating /mnt/store/melpa/working/doc-show-inline/
+Checking out 4c43aac0867af455d9aee341480725e8bbcd7569
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/doc-show-inline/
+  to /tmp/doc-show-inlineUZAU77/doc-show-inline-20250913.2251
+    doc-show-inline.el -> doc-show-inline.el
+Created doc-show-inline-20250913.2251.tar containing:
+  doc-show-inline-20250913.2251/
+  doc-show-inline-20250913.2251/doc-show-inline-pkg.el
+  doc-show-inline-20250913.2251/doc-show-inline.el
+ ✓ Success:
+  2025-09-17T01:01:42+0000  doc-show-inline-20250913.2251.entry
+  2025-09-17T01:01:42+0000  doc-show-inline-20250913.2251.tar
+Built doc-show-inline in 3.768s, finished at 2025-09-17T01:01:43+0000
